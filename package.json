@@ -1,0 +1,11 @@
+{
+  "name": "text-to-speech-api",
+  "version": "1.0.0",
+  "description": "Text-to-Speech API using gTTS",
+  "engines": {
+    "python": "3.9"
+  },
+  "scripts": {
+    "start": "python index.py"
+  }
+}
